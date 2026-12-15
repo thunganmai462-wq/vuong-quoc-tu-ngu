@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vương quốc Từ ngữ – Từ chỉ đặc điểm</title>
+<style>
+:root{--ink:#26345b;--blue:#5978dc;--pink:#ff8fb1;--yellow:#ffd66b;--mint:#8edcc5;--paper:#fffdf8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:linear-gradient(160deg,#e9f3ff,#fff0f5 55%,#fff8df);min-height:100vh}
+header{padding:22px 16px 16px;text-align:center;background:linear-gradient(120deg,#718ce9,#a18be8);color:white;border-radius:0 0 30px 30px;box-shadow:0 6px 18px #6479b533}
+h1{margin:5px 0;font-size:clamp(1.7rem,5vw,2.7rem)}header p{margin:6px auto;max-width:650px}
+nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:14px}
+button,.tab{border:0;border-radius:16px;padding:11px 16px;font-weight:750;background:white;color:var(--ink);cursor:pointer;box-shadow:0 3px 0 #d7dff5;transition:.15s}
+button:hover,.tab:hover{transform:translateY(-2px)}button:focus-visible,.tab:focus-visible{outline:3px solid #26345b}
+.tab.active{background:var(--yellow)}main{max-width:1000px;margin:auto;padding:8px 16px 40px}
+.panel{display:none;background:#ffffffdf;border:2px solid #fff;border-radius:26px;padding:clamp(16px,3vw,28px);box-shadow:0 12px 30px #5366a51a;margin:8px 0 18px}
+.panel.active{display:block}.eyebrow{font-size:.8rem;font-weight:800;letter-spacing:.08em;color:#6479c7;text-transform:uppercase}
+h2{margin:5px 0 12px;font-size:1.6rem}.lead{font-size:1.05rem;line-height:1.65}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:center}
+.cast{background:linear-gradient(140deg,#dfeaff,#ffe4ef);border-radius:24px;padding:22px;text-align:center;font-size:3.4rem}
+.cast small{display:block;font-size:.95rem;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin:16px 0}
+.card{background:#fff;border:2px solid #e8ecff;border-radius:20px;padding:16px;text-align:center}
+.emoji{font-size:2.8rem}.word{font-size:1.15rem;font-weight:850;color:#4d63bd}.muted{color:#68728f}
+.callout{background:#fff5ce;border-left:6px solid var(--yellow);padding:13px 16px;border-radius:14px;line-height:1.6}
+.video{background:#20294c;color:white;border-radius:22px;overflow:hidden;padding:16px;text-align:center}
+.stage{min-height:180px;display:grid;place-items:center;background:radial-gradient(circle,#fff7cf,#9db8f7);border-radius:16px;color:#26345b}
+.stage .scene{font-size:4.5rem;animation:bob 2s infinite ease-in-out}
+@keyframes bob{50%{transform:translateY(-9px) rotate(3deg)}}
+.video p{margin:10px 0}.video button{background:var(--yellow)}
+.progress{height:12px;background:#e7eaff;border-radius:20px;overflow:hidden;margin:12px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,#70cdb6,#718ce9);transition:width .3s}
+.question{padding:16px;background:#f5f7ff;border-radius:18px;margin:12px 0}
+.options{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.options button{background:white;border:2px solid #dfe5ff;box-shadow:none}
+.options button.selected{border-color:var(--blue);background:#e9edff}
+.feedback{min-height:28px;font-weight:750;margin-top:10px}.good{color:#16845f}.bad{color:#bd4d68}
+.dropzone{border:2px dashed #9ba9e8;border-radius:18px;padding:14px;min-height:90px;background:#f8f9ff}
+.wordbank{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0}
+.draggable{background:#fff0f5;border:2px solid #ffd1df;border-radius:14px;padding:9px 13px;font-weight:800;cursor:grab}
+.draggable:focus{outline:3px solid #718ce9}
+.zones{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.zone-title{font-weight:850;margin-bottom:8px}
+select{padding:10px;border-radius:12px;border:2px solid #dfe5ff;font:inherit}
+footer{text-align:center;padding:20px;color:#64708e;font-size:.9rem}
+@media(max-width:650px){.hero{grid-template-columns:1fr}.zones{grid-template-columns:1fr}nav{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}.tab{white-space:nowrap}}
+</style>
+</head>
+<body>
+<header>
+  <div style="font-size:2rem">🏰 ✨ 🦉</div>
+  <h1>VƯƠNG QUỐC TỪ NGỮ</h1>
+  <p>Chuyến phiêu lưu khám phá <b>từ chỉ đặc điểm</b> · Tiếng Việt lớp 2</p>
+  <div>🌈 Học mà chơi – Chơi mà học 🌈</div>
+</header>
+<nav aria-label="Các phần học liệu">
+  <button class="tab active" data-tab="home">🏡 Vào vương quốc</button>
+  <button class="tab" data-tab="learn">📖 Khám phá</button>
+  <button class="tab" data-tab="game">🎯 Trò chơi</button>
+  <button class="tab" data-tab="quiz">🧠 Thử tài</button>
+  <button class="tab" data-tab="finish">🏆 Tổng kết</button>
+</nav>
+<main>
+<section class="panel active" id="home">
+ <div class="hero">
+  <div><div class="eyebrow">Nhiệm vụ của nhà thám hiểm</div><h2>Giúp cú Mimo tìm lại những từ ngữ bị thất lạc!</h2>
+   <p class="lead">Xin chào các bạn nhỏ! Vương quốc Từ ngữ đang cần sự giúp đỡ. Hãy cùng Mimo quan sát sự vật, khám phá từ ngữ và vượt qua các thử thách nhé!</p>
+   <button onclick="show('learn')">Bắt đầu hành trình 🚀</button>
+  </div>
+  <div class="cast">🦉 🧚 🐰<small>Mimo, tiên Sao và thỏ Bông đang chờ bạn!</small></div>
+ </div>
+ <div class="callout"><b>Mục tiêu học tập:</b> Sau hoạt động, em có thể nhận biết từ chỉ đặc điểm, tìm được từ chỉ màu sắc, hình dáng, tính tình hoặc tính chất và dùng từ phù hợp để nói về sự vật.</div>
+ <div class="cards">
+  <div class="card"><div class="emoji">👀</div><b>Quan sát</b><p class="muted">Nhìn tranh, nghe gợi ý</p></div>
+  <div class="card"><div class="emoji">🧩</div><b>Thực hành</b><p class="muted">Phân loại từ ngữ</p></div>
+  <div class="card"><div class="emoji">⭐</div><b>Chinh phục</b><p class="muted">Trả lời câu hỏi</p></div>
+ </div>
+</section>
+
+<section class="panel" id="learn">
+ <div class="eyebrow">Chặng 1 · Khám phá kiến thức</div><h2>Từ chỉ đặc điểm là gì?</h2>
+ <p class="lead">Từ chỉ đặc điểm là những từ dùng để nói về đặc điểm của người, vật hoặc sự vật, chẳng hạn như màu sắc, hình dáng, kích thước, tính tình.</p>
+ <div class="video">
+  <b>🎬 PHIM MINI: KHU VƯỜN KÌ DIỆU</b>
+  <div class="stage"><div><div class="scene" id="scene">🍎</div><b id="sceneTitle">Quả táo đỏ</b></div></div>
+  <p id="sceneText">Mimo nhìn thấy một quả táo. Quả táo có màu đỏ. “Đỏ” là từ chỉ đặc điểm về màu sắc.</p>
+  <div class="progress"><div class="bar" id="movieBar"></div></div>
+  <button onclick="playMovie()">▶ Xem phim mini</button>
+  <button onclick="pauseMovie()">Ⅱ Tạm dừng</button>
+  <p style="font-size:.8rem;color:#dce3ff">Phim mini là hoạt cảnh chuyển cảnh có lời dẫn, không cần tải video hoặc trả phí.</p>
+ </div>
+ <h3>👁️ Cùng quan sát tranh</h3>
+ <div class="cards">
+  <div class="card"><div class="emoji">🍎</div><b>Quả táo đỏ</b><div class="word">đỏ</div><small class="muted">Màu sắc</small></div>
+  <div class="card"><div class="emoji">🐘</div><b>Chú voi to</b><div class="word">to</div><small class="muted">Kích thước</small></div>
+  <div class="card"><div class="emoji">🐰</div><b>Thỏ trắng</b><div class="word">trắng</div><small class="muted">Màu sắc</small></div>
+  <div class="card"><div class="emoji">😊</div><b>Bạn nhỏ vui vẻ</b><div class="word">vui vẻ</div><small class="muted">Tính tình / trạng thái</small></div>
+ </div>
+ <div class="callout">💡 <b>Ghi nhớ:</b> Các từ <b>đỏ, to, trắng, vui vẻ</b> giúp chúng ta biết thêm đặc điểm của sự vật hoặc con người.</div>
+ <button onclick="show('game')">Mình đã hiểu – đến thử thách! ➜</button>
+</section>
+
+<section class="panel" id="game">
+ <div class="eyebrow">Chặng 2 · Trò chơi phân loại</div><h2>🧺 Giỏ từ ngữ thần kỳ</h2>
+ <p>Kéo từ vào nhóm phù hợp. Trên điện thoại, em có thể chạm vào từ rồi chạm vào nhóm.</p>
+ <div class="wordbank" id="bank">
+  <button class="draggable" data-word="xanh">xanh</button><button class="draggable" data-word="cao">cao</button>
+  <button class="draggable" data-word="chăm chỉ">chăm chỉ</button><button class="draggable" data-word="chạy">chạy</button>
+  <button class="draggable" data-word="tròn">tròn</button><button class="draggable" data-word="đọc">đọc</button>
+ </div>
+ <div class="zones">
+  <div class="dropzone" data-kind="feature"><div class="zone-title">🌟 Từ chỉ đặc điểm</div><div class="muted">Thả từ vào đây</div><div class="items"></div></div>
+  <div class="dropzone" data-kind="action"><div class="zone-title">🏃 Từ chỉ hoạt động</div><div class="muted">Thả từ vào đây</div><div class="items"></div></div>
+ </div>
+ <p id="gameFeedback" class="feedback" aria-live="polite"></p>
+ <p><b>Điểm trò chơi:</b> <span id="gameScore">0</span>/6</p>
+ <button onclick="resetGame()">↻ Chơi lại</button>
+ <button onclick="show('quiz')">Qua phần thử tài ➜</button>
+</section>
+
+<section class="panel" id="quiz">
+ <div class="eyebrow">Chặng 3 · Thử tài nhà thám hiểm</div><h2>🧠 Chọn đáp án đúng</h2>
+ <div id="quizArea"></div>
+ <p><b>Số câu đúng:</b> <span id="quizScore">0</span>/5</p>
+ <button onclick="show('finish')">Xem kết quả 🏆</button>
+</section>
+
+<section class="panel" id="finish">
+ <div class="eyebrow">Chặng cuối · Vinh danh</div><h2>🏆 Bạn đã hoàn thành chuyến phiêu lưu!</h2>
+ <div class="cast" style="font-size:3rem">🎉 🦉 🌟 🎉<small>Vương quốc Từ ngữ cảm ơn em!</small></div>
+ <div class="cards">
+  <div class="card"><div class="emoji">🧺</div><b>Trò chơi</b><div class="word" id="finalGame">0/6</div></div>
+  <div class="card"><div class="emoji">🧠</div><b>Thử tài</b><div class="word" id="finalQuiz">0/5</div></div>
+ </div>
+ <div class="callout"><b>Em hãy nhớ:</b> Từ chỉ đặc điểm giúp chúng ta miêu tả màu sắc, hình dáng, kích thước, tính tình và những nét riêng của người, vật.</div>
+ <h3>🌱 Thử vận dụng</h3>
+ <p>Hãy nói hoặc viết một câu có sử dụng từ chỉ đặc điểm để miêu tả một đồ vật hoặc người thân của em.</p>
+ <textarea id="studentSentence" rows="3" style="width:100%;border:2px solid #dfe5ff;border-radius:14px;padding:12px;font:inherit" placeholder="Ví dụ: Bông hoa có màu vàng tươi."></textarea>
+ <p id="sentenceFeedback" class="feedback" aria-live="polite"></p>
+ <button onclick="checkSentence()">Kiểm tra gợi ý</button>
+ <button onclick="restart()">↻ Khám phá lại</button>
+</section>
+</main>
+<footer>Học liệu số minh họa · Tiếng Việt lớp 2 · Chủ đề: Từ chỉ đặc điểm<br>Giáo viên có thể điều chỉnh câu hỏi và ví dụ theo bài học đang dạy.</footer>
+<script>
+const tabs=[...document.querySelectorAll('.tab')];
+function show(id){document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id===id));tabs.forEach(t=>t.classList.toggle('active',t.dataset.tab===id));if(id==='finish'){document.getElementById('finalGame').textContent=gameScore+'/6';document.getElementById('finalQuiz').textContent=quizScore+'/5'}window.scrollTo({top:0,behavior:'smooth'})}
+tabs.forEach(t=>t.addEventListener('click',()=>show(t.dataset.tab)));
+const scenes=[
+ ['🍎','Quả táo đỏ','Mimo nhìn thấy một quả táo. Quả táo có màu đỏ. “Đỏ” là từ chỉ đặc điểm về màu sắc.'],
+ ['🐘','Chú voi to','Chú voi có thân hình to lớn. “To” là từ chỉ đặc điểm về kích thước.'],
+ ['🐰','Thỏ trắng','Bộ lông của thỏ có màu trắng. “Trắng” là từ chỉ đặc điểm về màu sắc.'],
+ ['🧒','Bạn nhỏ chăm chỉ','Bạn nhỏ chăm chỉ học bài. “Chăm chỉ” nói về tính tình, phẩm chất của bạn.']
+];let movieTimer=null,movieIndex=0;
+function renderScene(){let s=scenes[movieIndex];scene.textContent=s[0];sceneTitle.textContent=s[1];sceneText.textContent=s[2];movieBar.style.width=((movieIndex+1)/scenes.length*100)+'%'}
+function playMovie(){pauseMovie();renderScene();movieTimer=setInterval(()=>{movieIndex=(movieIndex+1)%scenes.length;renderScene()},3500)}
+function pauseMovie(){if(movieTimer)clearInterval(movieTimer);movieTimer=null}
+let gameScore=0,placed=new Set(),selectedWord=null;
+const kinds={xanh:'feature',cao:'feature','chăm chỉ':'feature',chạy:'action',tròn:'feature',đọc:'action'};
+document.querySelectorAll('.draggable').forEach(b=>{
+ b.draggable=true;b.addEventListener('dragstart',e=>{selectedWord=b.dataset.word;e.dataTransfer.setData('text/plain',selectedWord)});
+ b.addEventListener('click',()=>{selectedWord=b.dataset.word;document.querySelectorAll('.draggable').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');gameFeedback.textContent='Đã chọn “'+selectedWord+'”. Hãy chọn nhóm phù hợp.'});
+});
+document.querySelectorAll('.dropzone').forEach(z=>{
+ z.addEventListener('dragover',e=>e.preventDefault());
+ z.addEventListener('drop',e=>{e.preventDefault();placeWord(e.dataTransfer.getData('text/plain'),z)});
+ z.addEventListener('click',()=>{if(selectedWord)placeWord(selectedWord,z)});
+});
+function placeWord(w,z){if(!w||placed.has(w))return;let correct=kinds[w]===z.dataset.kind;let msg=document.getElementById('gameFeedback');
+ if(correct){placed.add(w);gameScore++;let el=document.createElement('span');el.className='draggable';el.textContent=w;el.style.display='inline-block';z.querySelector('.items').append(el);let source=[...document.querySelectorAll('.draggable')].find(x=>x.dataset.word===w);if(source)source.remove();document.getElementById('gameScore').textContent=gameScore;msg.textContent='✨ Chính xác! Em phân loại rất tốt.';msg.className='feedback good'}
+ else{msg.textContent='💡 Chưa đúng rồi. Hãy nghĩ xem từ này nói về đặc điểm hay hoạt động nhé!';msg.className='feedback bad'}
+ selectedWord=null;
+}
+function resetGame(){gameScore=0;placed.clear();document.getElementById('gameScore').textContent='0';gameFeedback.textContent='';document.querySelectorAll('.dropzone .items').forEach(x=>x.innerHTML='');bank.innerHTML='';['xanh','cao','chăm chỉ','chạy','tròn','đọc'].forEach(w=>{let b=document.createElement('button');b.className='draggable';b.dataset.word=w;b.textContent=w;b.draggable=true;b.addEventListener('dragstart',e=>e.dataTransfer.setData('text/plain',w));b.addEventListener('click',()=>{selectedWord=w;gameFeedback.textContent='Đã chọn “'+w+'”. Hãy chọn nhóm phù hợp.'});bank.append(b)})}
+const questions=[
+ ['Từ nào dưới đây chỉ màu sắc?',['nhảy','xanh','ngủ'],'xanh','“Xanh” cho biết màu sắc.'],
+ ['Từ nào chỉ đặc điểm về hình dáng?',['tròn','chạy','hát'],'tròn','“Tròn” nói về hình dáng.'],
+ ['Trong câu “Bạn Lan hiền lành”, từ nào chỉ đặc điểm?',['bạn','Lan','hiền lành'],'hiền lành','“Hiền lành” nói về tính nết.'],
+ ['Từ nào KHÔNG phải từ chỉ đặc điểm?',['cao','đẹp','đọc'],'đọc','“Đọc” là từ chỉ hoạt động.'],
+ ['Chọn từ thích hợp: “Bầu trời hôm nay rất …”',['xanh','chạy','viết'],'xanh','“Xanh” miêu tả màu sắc bầu trời.']
+];let quizScore=0,answered=new Set();
+function buildQuiz(){quizArea.innerHTML='';questions.forEach((q,i)=>{let d=document.createElement('div');d.className='question';d.innerHTML='<b>Câu '+(i+1)+'. '+q[0]+'</b><div class="options"></div><div class="feedback" aria-live="polite"></div>';q[1].forEach(opt=>{let b=document.createElement('button');b.textContent=opt;b.onclick=()=>{if(answered.has(i))return;answered.add(i);let f=d.querySelector('.feedback');if(opt===q[2]){quizScore++;f.textContent='⭐ Chính xác! '+q[3];f.className='feedback good'}else{f.textContent='💡 Đáp án đúng là “'+q[2]+'”. '+q[3];f.className='feedback bad'}document.getElementById('quizScore').textContent=quizScore;d.querySelectorAll('button').forEach(x=>x.disabled=true)};d.querySelector('.options').append(b) });quizArea.append(d)})}
+function checkSentence(){let s=studentSentence.value.trim();sentenceFeedback.textContent=s.length>5?'👏 Em đã viết câu. Hãy tự kiểm tra xem câu có từ miêu tả đặc điểm nào nhé!':'Em hãy viết một câu đầy đủ hơn nhé.';sentenceFeedback.className='feedback '+(s.length>5?'good':'bad')}
+function restart(){pauseMovie();movieIndex=0;renderScene();resetGame();quizScore=0;answered.clear();document.getElementById('quizScore').textContent='0';buildQuiz();studentSentence.value='';show('home')}
+buildQuiz();renderScene();
+</script>
+</body></html>
